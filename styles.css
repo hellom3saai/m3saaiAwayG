@@ -52,6 +52,39 @@ h1 {
   line-height: 0.95;
 }
 
+.topbar h2 {
+  max-width: 48rem;
+  margin: 0.75rem 0 1rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2.2vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.discord-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.65rem;
+  padding: 0.58rem 0.85rem;
+  color: #fff;
+  border-radius: 0.65rem;
+  background: #5865f2;
+  box-shadow: 0 14px 30px rgba(88, 101, 242, 0.28);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.discord-link svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+.discord-link:hover {
+  background: #4752c4;
+}
+
 .filter-bar {
   position: sticky;
   top: 0;
